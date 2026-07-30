@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Other Work</title>
+		<title>Philip Caraher - Other Work</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -19,16 +19,17 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="#header" class="logo">Other Work</a>
+						<a href="generic.html" class="logo">Other Work</a>
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li> <a href="index.html#header">Me</a></li>
-							<li> <a href="unity.html">Unity</a></li>
-							<li> <a href="unreal.html">Unreal</a></li>
+							<li><a href="index.html#header">Home</a></li>
+							<li><a href="unity.html">Unity</a></li>
 							<li class="active"><a href="generic.html">Other Work</a></li>
+							<li><a href="unreal.html">Unreal</a></li>
+							<li><a href="#footer">Contact</a></li>
 						</ul>
 						<ul class="icons">
 							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
@@ -38,115 +39,94 @@
 
 				<!-- Main -->
 					<div id="main">
+						<section class="post">
+							<header class="major">
+								<h1>Other Work</h1>
+								<p>Earlier shipped mobile, VR, AR, and client work that supports my Unity and cross-platform development background.</p>
+							</header>
 
-						<!-- Post -->
-							<section class="post">
-								<div class="box">
-									<h3>CLEAR Dementia Care App</h3>
-									<div class="row gtr-50 gtr-uniform">
-										<div class="col-4"><span class="image fit"><img src="images/clear0.webp" alt=""></span></div>
-										<div class="col-4"><span class="image fit"><img src="images/clear3.webp" alt=""></span></div>
-										<div class="col-4"><span class="image fit"><img src="images/clear4.webp" alt=""></span></div>
-									</div>
-									<p style = "padding-top: 10px;">
-										This was the largest project I took on during my time at Sentireal and it was for the Northern Health and Social Care Trust.
-										They have a team of dementia care researchers and psychologists that put together a system called C.L.E.A.R that is meant to help carers
-										of people with dementia.<br>
-										
-										The project was to create an app that would aid carers by providing learning information about the CLEAR system as well as tools 
-										to help utilise the CLEAR principles.<br>
+							<div class="box case-study">
+								<h2>CLEAR Dementia Care App</h2>
+								<div class="row gtr-50 gtr-uniform">
+									<div class="col-4"><span class="image fit"><img src="images/clear0.webp" alt="CLEAR Dementia Care app home screen"></span></div>
+									<div class="col-4"><span class="image fit"><img src="images/clear3.webp" alt="CLEAR Dementia Care app patient profile screen"></span></div>
+									<div class="col-4"><span class="image fit"><img src="images/clear4.webp" alt="CLEAR Dementia Care app tracking screen"></span></div>
+								</div>
+								<dl class="project-summary">
+									<dt>Role</dt>
+									<dd>Mixed Reality Application Developer at Sentireal</dd>
+									<dt>Focus</dt>
+									<dd>React Native, Expo, SQLite, patient profiles, time tracking, PDF export, and encrypted backup support.</dd>
+								</dl>
+								<p>
+									This was a cross-platform care-support app for the Northern Health and Social Care Trust. I built the main app experience over roughly a year, including content delivery, protected patient profiles, time entries, filtering, backup, and export features.
+								</p>
+								<p>
+									The project also sharpened my judgement around data flow: the original WordPress-to-SQLite content sync solved offline and linking concerns, but I would now reach for a simpler JSON-driven rendering path unless local querying was clearly required.
+								</p>
+								<ul class="actions special">
+									<li><a href="https://play.google.com/store/apps/details?id=com.nhsct.clearcare&hl=en&gl=US" class="button large" target="_blank" rel="noopener noreferrer">Google Play</a></li>
+								</ul>
+							</div>
 
-										The app was developed with React Native and Expo tools as we were required to release on both Android and iOS devices. 
-										I had never worked with Javascript before so I learned whilst doing the project.<br>
+							<div class="box case-study">
+								<h2>Echoes of the Causeway</h2>
+								<div class="row gtr-50 gtr-uniform">
+									<div class="col-12"><span class="image fit"><img src="images/seagods0.jpg" alt="Echoes of the Causeway illustrated story scene"></span></div>
+								</div>
+								<dl class="project-summary">
+									<dt>Role</dt>
+									<dd>Android developer at Sentireal</dd>
+									<dt>Focus</dt>
+									<dd>Native Android screens, navigation, bespoke UI, story content, audio, and interactive elements.</dd>
+								</dl>
+								<p>
+									This tourism companion app was built with the Causeway Coast and Glens Borough Council and other funders. I implemented the Android screens, navigation, custom UI, and interactive story moments for historical and folkloric content across the council area.
+								</p>
+								<ul class="actions special">
+									<li><a href="https://www.sentireal.com/post/echoes-of-the-causeway-mobile-app" class="button large" target="_blank" rel="noopener noreferrer">Blog Post</a></li>
+									<li><a href="https://apps.apple.com/gb/app/echoes-of-the-causeway/id1493989236?platform=iphone" class="button large" target="_blank" rel="noopener noreferrer">App Store</a></li>
+								</ul>
+							</div>
 
-										Over the course of around a year I developed the project to feature:
-										<ul>
-											<li>
-												A wordpress driven information section. The app queries a wordpress content management site that returns a json object. This object then gets
-												deserialised into a SQLite database. I would definitely not do it this way second time around, at the time I thought this would be a good way for 
-												pages within the app to be able to link to each other but it overcomplicated everything and the json object was probably enough to generate the 
-												page views on the app.
-											</li>
-											<li>
-												Patient profile creation. The user is able to create password protected profiles to keep track of individual patient information.
-											</li>
-											<li>
-												Time tracking system. The user can record a time and date entry with information and filter tags about what state the patient was in at that 
-												date and time.
-											</li>
-											<li>
-												The patient profiles and time data can be backed up to an Amazon S3 bucket over an encrypted connection.
-											</li>
-											<li>
-												The time data is displayed in a custom date and time range view and can be exported to a pdf file.
-											</li>
-										</ul>
-									</p>										
-									<ul class="actions special">
-											<li><a href="https://play.google.com/store/apps/details?id=com.nhsct.clearcare&hl=en&gl=US" class="button large" target="_blank" rel="noopener noreferrer">Google Play</a></li>
-									</ul>	
-								</div>		
-
-								<div class="box">
-									<h3>Echoes of the Causeway</h3>
-									<div class="row gtr-50 gtr-uniform">
-										<div class="col-12"><span class="image fit"><img src="images/seagods0.jpg" alt=""></span></div>
-									</div>
-									<p style = "padding-top: 10px;">
-										This project was in partnership with the Causeway Coast and Glens Borough Council amongst other funders to create 
-										a companion tourism application. It featured information about multiple historical and fantastical sites within the 
-										council area, audio pieces with actors performing stories from the area, and little interactive bits to highlight parts
-										of the stories.<br>
-
-										My part of development was in Android Studio with Java. I set up all of the screens and navigation and implemented the 
-										bespoke UI and interactive elements.
-
-									</p>										
-									<ul class="actions special">
-											<li><a href="https://www.sentireal.com/post/echoes-of-the-causeway-mobile-app" class="button large" target="_blank" rel="noopener noreferrer">Blog Post</a></li>
-											<li><a href="https://apps.apple.com/gb/app/echoes-of-the-causeway/id1493989236?platform=iphone" class="button large" target="_blank" rel="noopener noreferrer">App Store</a></li>
-											
-									</ul>	
-								</div>	
-
-								<div class="box">
-									<h3>LYRIC theatre VR App</h3>
-									<div class="row gtr-50 gtr-uniform">
-										<div class="col-6"><span class="image fit"><img src="images/lyric0.webp" alt=""></span></div>
-										<div class="col-6"><span class="image fit"><img src="images/lyric1.webp" alt=""></span></div>
-									</div>
-									<p style = "padding-top: 10px;">
-										My first VR project. In partnership with a local theatre company. They wanted a VR app with multiple experiences.
-										We filmed multiple 360 videos for playback in the app. We made a 3D underwater experience to be a part of one of their 
-										recycling projects. You had to pick up plastic bottles from a river bed while walking along the bed.<br>
-
-										I used the Virtual Reality Toolkit (VRTK) package for Unity to set up common VR interactions and scenes like point and select and grabbing. All of the scenes use the 
-										pointer interactions for UI interaction and the underwater scene uses the grab interaction as well.
-									</p>										
-									<ul class="actions special">
-											<li><a href="https://www.sentireal.com/post/lyric-theatre-vr-project-blackout" class="button large" target="_blank" rel="noopener noreferrer">Blog post</a></li>
-									</ul>	
-								</div>	
-							</section>
-
+							<div class="box case-study">
+								<h2>LYRIC Theatre VR App</h2>
+								<div class="row gtr-50 gtr-uniform">
+									<div class="col-6"><span class="image fit"><img src="images/lyric0.webp" alt="LYRIC Theatre VR underwater scene"></span></div>
+									<div class="col-6"><span class="image fit"><img src="images/lyric1.webp" alt="LYRIC Theatre VR 360 video scene"></span></div>
+								</div>
+								<dl class="project-summary">
+									<dt>Role</dt>
+									<dd>Unity VR developer at Sentireal</dd>
+									<dt>Focus</dt>
+									<dd>Unity VR scenes, VRTK interactions, 360 video playback, pointer UI, and object grabbing.</dd>
+								</dl>
+								<p>
+									This was my first VR project, built in partnership with a local theatre company. I used Unity and VRTK to implement 360 video experiences, pointer-based UI, and an underwater interaction scene where players collected plastic bottles from a river bed.
+								</p>
+								<ul class="actions special">
+									<li><a href="https://www.sentireal.com/post/lyric-theatre-vr-project-blackout" class="button large" target="_blank" rel="noopener noreferrer">Blog Post</a></li>
+								</ul>
+							</div>
+						</section>
 					</div>
 
 				<!-- Footer -->
 					<footer id="footer">
-							<section class="split contact">							
-								<section>
-									<div class="row">						
-										<div class="col-6 col-12-small">
-											<h3>Social</h3>
-											<ul class="icons alt">
-												<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-												<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:caraherphilip@gmail.com">caraherphilip@gmail.com</a></p>
 							</section>
-						</footer>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
 
 				<!-- Copyright -->
 					<div id="copyright">

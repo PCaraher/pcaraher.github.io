@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Philip Caraher Portfolio</title>
+		<title>Philip Caraher - Unity Systems Programmer</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -20,7 +20,7 @@
 				<!-- Intro -->
 					<div id="intro">
 						<h1>Philip Caraher</h1>
-						<p>My Portfolio of Professional and Personal game dev projects</p>
+						<p>Unity systems programmer building simulation gameplay, performance fixes, editor tools, and ShaderGraph-driven UX for shipped games.</p>
 						<ul class="actions">
 							<li><a href="#header" class="button icon solo fa-arrow-down scrolly">Continue</a></li>
 						</ul>
@@ -28,16 +28,17 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="#header" class="logo">My Portfolio</a>
+						<a href="#header" class="logo">Unity Systems Programmer</a>
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li class="active"><a href="#header">Me</a></li>
-							<li> <a href="unity.html">Unity</a></li>
-							<li> <a href="unreal.html">Unreal</a></li>
-							<li> <a href="generic.html">Other Work</a></li>
+							<li class="active"><a href="#header">Home</a></li>
+							<li><a href="unity.html">Unity</a></li>
+							<li><a href="generic.html">Other Work</a></li>
+							<li><a href="unreal.html">Unreal</a></li>
+							<li><a href="#footer">Contact</a></li>
 						</ul>
 						<ul class="icons">
 							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
@@ -47,29 +48,135 @@
 
 				<!-- Main -->
 					<div id="main">
-						<div class="box">
-							<div class="row aln-center"><p><span class="image fit"><img src="images/Circle_Profile_pic.png" alt=""/></span></p></div>
-							<p>Currently working as the Lead Systems Programmer at Rocket Flair Studios on the survival city builders 
-								<a href ="https://store.steampowered.com/app/1143070/Dynasty_of_the_Sands/">Dynasty of the Sands</a>
-								and <a href = "https://store.steampowered.com/app/1254320/Surviving_the_Abyss/">Surviving the Abyss</a>. <br>
-								Based in Japan
-							</p>
-						</div>
+						<section class="post">
+							<div class="box profile-summary">
+								<div class="row gtr-50 aln-middle">
+									<div class="col-4 col-12-small">
+										<span class="image fit"><img src="images/Circle_Profile_pic.png" alt="Portrait of Philip Caraher" /></span>
+									</div>
+									<div class="col-8 col-12-small">
+										<h2>Philip Caraher - Unity Systems Programmer</h2>
+										<p>
+											I am a Lead Systems Programmer at Rocket Flair Studios, based in Kobe, Japan. I specialize in maintainable Unity C# systems for simulation games, with production experience across <a href="https://store.steampowered.com/app/1143070/Dynasty_of_the_Sands/" target="_blank" rel="noopener noreferrer">Dynasty of the Sands</a>, <a href="https://store.steampowered.com/app/1254320/Surviving_the_Abyss/" target="_blank" rel="noopener noreferrer">Surviving the Abyss</a>, and <a href="https://store.steampowered.com/app/3168110/SkyRig/" target="_blank" rel="noopener noreferrer">SkyRig</a>.
+										</p>
+										<ul class="actions">
+											<li><a href="unity.html" class="button primary">Unity Work</a></li>
+											<li><a href="generic.html" class="button">Other Work</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+							<div class="box">
+								<h3>Core Strengths</h3>
+								<ul class="skill-strip">
+									<li>Unity C#</li>
+									<!-- <li>ECS / Jobs</li> -->
+									<li>ShaderGraph</li>
+									<li>Addressables</li>
+									<li>Profiling</li>
+									<li>Editor Tools</li>
+									<li>Terrain</li>
+									<li>Pathfinding</li>
+								</ul>
+								<div class="row core-strengths">
+									<div class="col-4 col-12-small">
+										<h4>Systems</h4>
+										<ul class="detail-list">
+											<details>
+												<summary>Agent simulation systems</summary>
+												<p>Villagers/Crew have jobs and resource gathering behaviour. Threat/anomaly behaviour.</p>
+											</details>
+											<details>
+												<summary>Resource and economy systems</summary>
+												<p>Resource gathering & production loops.</p>
+											</details>
+											<details>
+												<summary>Grid and placement systems</summary>
+												<p>Uniform and non-uniform grids, building footprints, snapping, rotations, and placement validation.</p>
+											</details>
+											<details>
+												<summary>Terrain and world-data systems</summary>
+												<p>Runtime terrain height and splatmap reads, and converting terrain-based efficiency data into usable/viewable game data.</p>
+											</details>
+											<!-- <details>
+												<summary>ECS/Jobs automation systems</summary>
+												<p>Parallel rig simulation, temperature, power, fluid flow, and resource-processing systems.</p>
+											</details> -->
+											<details>
+												<summary>Visual UX systems</summary>
+												<p>Lenses, construction grids, resource overlays, colourblind-friendly data textures, and ShaderGraph-driven feedback.</p>
+											</details>
+										</ul>
+									</div>
+									<div class="col-4 col-12-small">
+										<h4>Performance</h4>
+										<ul class="detail-list">
+											<details>
+												<summary>Addressable groups and loading</summary>
+												<p>Asset group setup, on-demand loading paths, and residency reductions for large simulation content.</p>
+											</details>
+											<details>
+												<summary>CPU/GPU deep profiling</summary>
+												<p>Unity Profiler, ProfileMarker instrumentation, Frame Debugger, and Nsight investigations.</p>
+											</details>
+											<details>
+												<summary>Memory profiling and management</summary>
+												<p>Memory Profiler captures, prefab residency issues, loaded-but-unseen assets, and memory pressure cleanup.</p>
+											</details>
+											<details>
+												<summary>Rendering and shader bottlenecks</summary>
+												<p>Terrain shader investigation, ShaderGraph cost checks, LOD tuning, and rendering-path debugging.</p>
+											</details>
+											<details>
+												<summary>Asset residency and import audits</summary>
+												<p>Oversized textures, audio import settings, irregular asset sizes, and content that stayed loaded longer than needed.</p>
+											</details>
+										</ul>
+									</div>
+									<div class="col-4 col-12-small">
+										<h4>Tools</h4>
+										<ul class="detail-list">
+											<details>
+												<summary>Designer-facing editor windows</summary>
+												<p>Focused tools that let designers inspect, prepare, and edit production data without digging through scenes manually.</p>
+											</details>
+											<details>
+												<summary>Custom inspectors</summary>
+												<p>Inspector UI that exposes useful controls, hides noise, and makes complex assets safer to edit.</p>
+											</details>
+											<details>
+												<summary>Validation and setup tools</summary>
+												<p>Checks for missing references, invalid scene setup, component requirements, and data that would break at runtime.</p>
+											</details>
+											<details>
+												<summary>Asset setup workflow tools</summary>
+												<p>Automation that speeds up repetitive asset preparation for designers and artists.</p>
+											</details>
+											<!-- <details>
+												<summary>Production data inspection workflows</summary>
+												<p>Tools that scan scene objects by component, prepare manifests, and make authored content easier to review before shipping.</p>
+											</details> -->
+										</ul>
+									</div>
+								</div>
+							</div>
+						</section>
 					</div>
 
 				<!-- Footer -->
 					<footer id="footer">
-						<section class="split contact">							
+						<section class="split contact">
 							<section>
-								<div class="row">							
-									<div class="col-6 col-12-small">
-										<h3>Social</h3>
-										<ul class="icons alt">
-											<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-											<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
-										</ul>
-									</div>
-								</div>
+								<h3>Email</h3>
+								<p><a href="mailto:caraherphilip@gmail.com">caraherphilip@gmail.com</a></p>
+							</section>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
 							</section>
 						</section>
 					</footer>
@@ -80,12 +187,6 @@
 					</div>
 
 					<div class="bg fixed" style="transform: none;"></div>
-
-				<!-- Cookie Consent Banner-->	
-				<div id="cookieConsent">
-					<div id="closeCookieConsent">x</div>
-					This website is using cookies. <a href="#" target="_blank">More info</a>. <a class="cookieConsentOK">That's Fine</a>
-				</div>
 
 			</div>
 

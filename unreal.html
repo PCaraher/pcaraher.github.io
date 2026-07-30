@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Philip Caraher - Unity</title>
+		<title>Philip Caraher - Unreal Work</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -19,16 +19,17 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="unity.html" class="logo">Unreal</a>
+						<a href="unreal.html" class="logo">Unreal</a>
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul class="links">
-							<li> <a href="index.html#header">Me</a></li>
-							<li> <a href="unity.html">Unity</a></li>
-							<li class="active"> <a href="unreal.html">Unreal</a></li>
-							<li> <a href="generic.html">Other Work</a></li>
+							<li><a href="index.html#header">Home</a></li>
+							<li><a href="unity.html">Unity</a></li>
+							<li><a href="generic.html">Other Work</a></li>
+							<li class="active"><a href="unreal.html">Unreal</a></li>
+							<li><a href="#footer">Contact</a></li>
 						</ul>
 						<ul class="icons">
 							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
@@ -38,49 +39,50 @@
 
 				<!-- Main -->
 					<div id="main">
+						<section class="post">
+							<header class="major">
+								<h1>Unreal</h1>
+								<p>Small UE5 learning projects alongside my primary Unity production work.</p>
+							</header>
 
-						<!-- Post -->
-						<section class="Post">
-							<div class="box">
-								<h3>RTS Camera</h3>
+							<div class="box case-study">
+								<h2>RTS Camera</h2>
 								<div class="row gtr-50 gtr-uniform">
-									<!--TODO Need images-->
-									<div class="col-6"><span class="image fit"><img src="images/rtsBP.png" alt=""></span></div>
-									<div class="col-6"><span class="image fit"><img src="images/rtsIMC.png" alt=""></span></div>
+									<div class="col-6"><span class="image fit"><img src="images/rtsBP.png" alt="Unreal Engine blueprint graph for RTS camera movement"></span></div>
+									<div class="col-6"><span class="image fit"><img src="images/rtsIMC.png" alt="Unreal Engine enhanced input mapping context for RTS camera controls"></span></div>
 								</div>
-								<p style = "padding-top: 10px;">
-									This is a small project I started in order to learn how to use UE5. The idea was that I wanted to recreate the camera system
-									from the first Halo Wars game. I am continuing work on this whenever I get the time and it may develop into a game but for 
-									now I'm happy to use it as a learning tool for blueprints and C++.<br>
-
-									I'm using the mapping contexts with Enhanced Input input actions to set up inputs for both controller and keyboard/mouse. Currently the camera
-									is on a spring arm parented to an empty actor and the actor is the thing that's being moved around. The actor translates/rotates
-									which brings the camera with it and the zooming uses a timeline to output the rotation and position the camera should have at each 
-									zoom level.
-								</p>										
+								<dl class="project-summary">
+									<dt>Role</dt>
+									<dd>Personal UE5 learning project</dd>
+									<dt>Focus</dt>
+									<dd>Enhanced Input, controller and keyboard support, spring-arm camera movement, zoom timelines, Blueprints, and C++.</dd>
+								</dl>
+								<p>
+									I started this project to recreate the camera feel from the first Halo Wars while learning Unreal Engine 5. The camera uses Enhanced Input mapping contexts for controller and keyboard/mouse input, with movement driven by an actor and zoom handled through timeline output for camera rotation and position.
+								</p>
 								<ul class="actions special">
-										<li><a href="https://github.com/PCaraher/RTSCamera" class="button large" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-								</ul>	
-							</div>		
+									<li><a href="https://github.com/PCaraher/RTSCamera" class="button large" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+								</ul>
+							</div>
 						</section>
 					</div>
 
 				<!-- Footer -->
 					<footer id="footer">
-							<section class="split contact">							
-								<section>
-									<div class="row">								
-										<div class="col-6 col-12-small">
-											<h3>Social</h3>
-											<ul class="icons alt">
-												<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-												<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
-											</ul>
-										</div>
-									</div>
-								</section>
+						<section class="split contact">
+							<section>
+								<h3>Email</h3>
+								<p><a href="mailto:caraherphilip@gmail.com">caraherphilip@gmail.com</a></p>
 							</section>
-						</footer>
+							<section>
+								<h3>Social</h3>
+								<ul class="icons alt">
+									<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+									<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+								</ul>
+							</section>
+						</section>
+					</footer>
 
 				<!-- Copyright -->
 					<div id="copyright">

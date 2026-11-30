@@ -36,23 +36,4 @@
 
 	updateImage();
 	controls.hidden = false;
-
-	const viewer = document.querySelector('.archer-photo-viewer');
-	if (typeof viewer.showModal !== 'function') return;
-
-	const photo = viewer.querySelector('img');
-	for (const link of document.querySelectorAll('.archer-screenshots a')) {
-		link.setAttribute('aria-haspopup', 'dialog');
-		link.addEventListener('click', event => {
-			if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-			event.preventDefault();
-			photo.alt = link.querySelector('img').alt;
-			photo.src = link.href;
-			viewer.showModal();
-		});
-	}
-
-	viewer.addEventListener('click', event => {
-		if (event.target === viewer) viewer.close();
-	});
 })();

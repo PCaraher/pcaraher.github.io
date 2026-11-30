@@ -256,3 +256,49 @@
 		}
 
 })(jQuery);
+
+(function() {
+	var viewer = document.createElement('dialog');
+	if (typeof viewer.showModal !== 'function') return;
+
+	var images = document.querySelectorAll('#main .image img, #main .archer-screenshots img');
+	if (images.length === 0) return;
+
+	viewer.className = 'photo-viewer';
+	viewer.setAttribute('aria-label', 'Photo viewer');
+	viewer.innerHTML = '<form method="dialog"><button type="submit" autofocus aria-label="Close photo" title="Close photo">'
+		+ '<span class="icon fa-times" aria-hidden="true"></span></button></form>';
+
+	var photo = document.createElement('img');
+	viewer.appendChild(photo);
+	document.body.appendChild(viewer);
+
+	images.forEach(function(image, index) {
+		var link = image.closest('a');
+		if (link && (link.href !== image.src || link.target || link.hasAttribute('download'))) return;
+
+		if (!link) {
+			link = document.createElement('a');
+			link.href = image.src;
+			image.before(link);
+			link.appendChild(image);
+		}
+
+		var description = image.alt.trim() || 'Screenshot ' + (index + 1);
+		link.classList.add('photo-viewer-link');
+		link.setAttribute('aria-label', 'View ' + description);
+		link.setAttribute('aria-haspopup', 'dialog');
+		link.addEventListener('click', function(event) {
+			if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+			event.preventDefault();
+			photo.alt = description;
+			photo.src = link.href;
+			link.focus({ preventScroll: true });
+			viewer.showModal();
+		});
+	});
+
+	viewer.addEventListener('click', function(event) {
+		if (event.target === viewer) viewer.close();
+	});
+})();

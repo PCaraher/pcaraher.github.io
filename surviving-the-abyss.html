@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Massively by HTML5 UP | html5up.net | CCA 3.0 license -->
+<html lang="en">
+	<head>
+		<title>Surviving the Abyss Case Study | Philip Caraher</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="assets/css/main.css">
+		<link rel="stylesheet" href="assets/css/project-pages.css">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<header id="header">
+				<a href="index.html#header" class="logo">Philip Caraher</a>
+			</header>
+			<nav id="nav" aria-label="Main navigation">
+				<ul class="links">
+					<li><a href="index.html#header">Home</a></li>
+					<li class="active"><a href="unity.html">Unity</a></li>
+					<li><a href="generic.html">Other Work</a></li>
+					<li><a href="unreal.html">Unreal</a></li>
+					<li><a href="#footer">Contact</a></li>
+				</ul>
+				<ul class="icons">
+					<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+					<li><a href="https://github.com/PCaraher" class="icon fa-github"><span class="label">GitHub</span></a></li>
+				</ul>
+			</nav>
+			<main id="main">
+				<article>
+					<header>
+						<p><a href="unity.html#surviving-the-abyss"><span class="icon fa-arrow-left" aria-hidden="true"></span> Back to Projects</a></p>
+						<h1>Surviving the Abyss</h1>
+						<p><strong>Gameplay Programmer at Rocket Flair Studios</strong>
+						Surviving the Abyss is an underwater colony simulation. I worked on how players place and connect buildings, how artists set up building assets in Unity, and how the game renders objects outside lit areas.</p>
+					</header>
+					<div class="row gtr-50 gtr-uniform project-gallery">
+						<div class="col-6 col-12-small">
+							<a class="image fit" href="images/sta0.jpg"><img src="images/sta0.jpg" width="1920" height="1080" alt="Underwater base with a building management panel open in Surviving the Abyss"></a>
+						</div>
+						<div class="col-6 col-12-small">
+							<a class="image fit" href="images/sta1.jpg"><img src="images/sta1.jpg" width="1920" height="1080" alt="Wide view of an underwater colony, with lights tracing the connected tunnels"></a>
+						</div>
+					</div>
+					<section>
+						<h2>Key Contributions</h2>
+						<ul>
+							<li>Implemented building placement rules around an eight-direction A* grid, including irregular footprints, snapping, rotation, and terrain-aware validation.</li>
+							<li>Developed tunnel-connection logic that maps grid directions to tunnel segments and junction prefabs with the correct scale and rotation.</li>
+							<li>Wrote building asset guidelines and built Unity setup tools so imported building models line up with tunnels and doorways.</li>
+							<li>Built runtime terrain tools shared with Dynasty of the Sands for systems that need terrain data while the game is running.</li>
+							<li>Extended the existing JSON save system with versioning and fixed save and load failures as gameplay data changed.</li>
+							<li>Used Unity Profiler and ProfileMarker instrumentation to isolate CPU bottlenecks.</li>
+							<li>Built a lighting-aware LOD system that uses lower-poly meshes for unlit objects at medium distance and culls them farther away.</li>
+							<li>Worked on simulation and threat systems, including state-driven behaviour that responds to game stage and building composition.</li>
+						</ul>
+					</section>
+					<ul class="actions">
+						<li><a href="https://store.steampowered.com/app/1254320/Surviving_the_Abyss/" class="button" target="_blank" rel="noopener noreferrer"><span class="icon fa-steam" aria-hidden="true"></span> View on Steam</a></li>
+					</ul>
+				</article>
+			</main>
+			<footer id="footer">
+				<section class="split contact">
+					<section>
+						<h2>Social</h2>
+						<ul class="icons alt">
+							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</section>
+			</footer>
+			<div id="copyright">
+				<ul><li>Philip Caraher</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+			</div>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

@@ -4676,8 +4676,14 @@ input, select, textarea {
 				text-transform: uppercase;
 			}
 
-			.core-strengths ul {
+			.core-strengths .detail-list {
+				list-style: none;
 				margin-bottom: 0.75rem;
+				padding-left: 0;
+			}
+
+			.core-strengths .detail-list > li {
+				padding-left: 0;
 			}
 
 			.core-strengths li,
@@ -4714,8 +4720,11 @@ input, select, textarea {
 				transform: rotate(90deg);
 			}
 
-			.core-strengths .detail-list p {
-				margin: 0.4rem 0 0.75rem 1.15rem;
+			.core-strengths details ul {
+				line-height: 1.65;
+				list-style: disc;
+				margin: 0.4rem 0 0.75rem 1rem;
+				text-align: left;
 			}
 
 			.case-study h2 {
@@ -4812,7 +4821,7 @@ input, select, textarea {
 				margin-top: 0.5rem;
 			}
 
-			.archer-controls:not([hidden]) {
+			.clip-controls:not([hidden]) {
 				display: flex;
 				flex-wrap: wrap;
 				gap: 0.5rem;
@@ -4820,23 +4829,23 @@ input, select, textarea {
 				margin-bottom: 1rem;
 			}
 
-				.archer-controls button.small {
+				.clip-controls button.small {
 					font-size: 12px;
 					letter-spacing: 0;
 					min-height: 36px;
 					padding-inline: 0.8rem;
 				}
 
-				.archer-controls button:focus-visible {
+				.clip-controls button:focus-visible {
 					outline: 2px solid #212931;
 					outline-offset: 2px;
 				}
 
-				.archer-controls button.primary:hover {
+				.clip-controls button.primary:hover {
 					background-color: #394552;
 				}
 
-				.archer-controls button.archer-motion {
+				.clip-controls button.clip-motion {
 					width: 36px;
 					padding: 0;
 				}

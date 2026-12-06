@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Philip Caraher - Unity Systems Programmer</title>
+		<title>Philip Caraher - Unity Developer</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -20,7 +20,7 @@
 				<!-- Intro -->
 					<div id="intro">
 						<h1>Philip Caraher</h1>
-						<p>Unity systems programmer building simulation gameplay, performance fixes, editor tools, and ShaderGraph-driven UX for shipped games.</p>
+						<p>Unity developer building simulation gameplay, performance fixes, editor tools, and ShaderGraph-driven UX for shipped games.</p>
 						<ul class="actions">
 							<li><a href="#header" class="button icon solo fa-arrow-down scrolly">Continue</a></li>
 						</ul>
@@ -28,7 +28,7 @@
 
 				<!-- Header -->
 					<header id="header">
-						<a href="#header" class="logo">Unity Systems Programmer</a>
+						<a href="#header" class="logo">Unity Developer</a>
 					</header>
 
 				<!-- Nav -->
@@ -55,9 +55,9 @@
 										<span class="image fit"><img src="images/Circle_Profile_pic.png" alt="Portrait of Philip Caraher" /></span>
 									</div>
 									<div class="col-8 col-12-small">
-										<h2>Philip Caraher - Unity Systems Programmer</h2>
+										<h2>Philip Caraher - Unity Developer</h2>
 										<p>
-											I am a Lead Systems Programmer at Rocket Flair Studios, based in Kobe, Japan. I specialize in maintainable Unity C# systems for simulation games, with production experience across <a href="https://store.steampowered.com/app/1143070/Dynasty_of_the_Sands/" target="_blank" rel="noopener noreferrer">Dynasty of the Sands</a>, <a href="https://store.steampowered.com/app/1254320/Surviving_the_Abyss/" target="_blank" rel="noopener noreferrer">Surviving the Abyss</a>, and <a href="https://store.steampowered.com/app/3168110/SkyRig/" target="_blank" rel="noopener noreferrer">SkyRig</a>.
+											I'm based in Kobe, Japan, and work as a Lead Systems Programmer at Rocket Flair Studios. I build maintainable Unity C# systems for simulation games, and my production work includes <a href="https://store.steampowered.com/app/1143070/Dynasty_of_the_Sands/" target="_blank" rel="noopener noreferrer">Dynasty of the Sands</a>, <a href="https://store.steampowered.com/app/1254320/Surviving_the_Abyss/" target="_blank" rel="noopener noreferrer">Surviving the Abyss</a>, and <a href="https://store.steampowered.com/app/3168110/SkyRig/" target="_blank" rel="noopener noreferrer">SkyRig</a>.
 										</p>
 										<ul class="actions">
 											<li><a href="unity.html" class="button primary">Unity Work</a></li>
@@ -82,72 +82,204 @@
 									<div class="col-4 col-12-small">
 										<h4>Systems</h4>
 										<ul class="detail-list">
-											<details>
-												<summary>Agent simulation systems</summary>
-												<p>Villagers/Crew have jobs and resource gathering behaviour. Threat/anomaly behaviour.</p>
-											</details>
-											<details>
-												<summary>Resource and economy systems</summary>
-												<p>Resource gathering & production loops.</p>
-											</details>
-											<details>
-												<summary>Grid and placement systems</summary>
-												<p>Uniform and non-uniform grids, building footprints, snapping, rotations, and placement validation.</p>
-											</details>
-											<details>
-												<summary>Terrain and world-data systems</summary>
-												<p>Runtime terrain height and splatmap reads, and converting terrain-based efficiency data into usable/viewable game data.</p>
-											</details>
-											<details>
-												<summary>Visual UX systems</summary>
-												<p>Lenses, construction grids, resource overlays, colourblind-friendly data textures, and ShaderGraph-driven feedback.</p>
-											</details>
+											<li>
+												<details>
+													<summary>Agent simulation systems</summary>
+													<ul>
+														<li>Villagers/Crew with jobs and resource gathering behaviour.</li>
+														<li>Threat (Enemy) behaviour and states.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Resource and economy systems</summary>
+													<ul>
+														<li>Resource gathering and production loops.</li>
+														<li>Farming, harvesting and delivery.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Grid and placement systems</summary>
+													<ul>
+														<li>Uniform and non-uniform grids.</li>
+														<li>Building footprints, snapping and rotation.</li>
+														<li>Terrain-aware placement validation.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Terrain and world-data systems</summary>
+													<ul>
+														<li>Runtime terrain height and splatmap reads.</li>
+														<li>Terrain weights for farming and mud pit efficiency.</li>
+														<li>Water map baking and drinking range visualisation.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Visual UX systems</summary>
+													<ul>
+														<li>Water lenses with colour-vision palettes.</li>
+														<li>Construction grids and resource overlays.</li>
+														<li>Configurable ShaderGraph dithering and dissolves.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>ECS and Jobs automation</summary>
+													<ul>
+														<li>Parallel temperature and power systems.</li>
+														<li>ECS entities for pipe contents and temperature checks.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Playable UI</summary>
+													<ul>
+														<li>Resource HUDs, inventory lists and tooltips.</li>
+														<li>Responsive Unity uGUI layouts.</li>
+														<li>Event-driven updates and separate static and dynamic canvases.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Save and load</summary>
+													<ul>
+														<li>Versioned existing JSON saves across two games.</li>
+														<li>Debugged loading failures as gameplay data changed.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Player controls and mobile AR</summary>
+													<ul>
+														<li>AR Foundation and 6DOF mobile controls.</li>
+														<li>Playable photo puzzles tested on Android.</li>
+														<li>Reusable first-person movement and interaction.</li>
+													</ul>
+												</details>
+											</li>
 										</ul>
 									</div>
 									<div class="col-4 col-12-small">
 										<h4>Performance</h4>
 										<ul class="detail-list">
-											<details>
-												<summary>Addressable groups and loading</summary>
-												<p>Asset group setup, on-demand loading paths, and residency reductions for large simulation content.</p>
-											</details>
-											<details>
-												<summary>CPU/GPU deep profiling</summary>
-												<p>Unity Profiler, ProfileMarker instrumentation, Frame Debugger, and Nsight investigations.</p>
-											</details>
-											<details>
-												<summary>Memory profiling and management</summary>
-												<p>Memory Profiler captures, prefab residency issues, loaded-but-unseen assets, and memory pressure cleanup.</p>
-											</details>
-											<details>
-												<summary>Rendering and shader bottlenecks</summary>
-												<p>Terrain shader investigation, ShaderGraph cost checks, LOD tuning, and rendering-path debugging.</p>
-											</details>
-											<details>
-												<summary>Asset residency and import audits</summary>
-												<p>Oversized textures, audio import settings, irregular asset sizes, and content that stayed loaded longer than needed.</p>
-											</details>
+											<li>
+												<details>
+													<summary>Addressable groups and loading</summary>
+													<ul>
+														<li>Addressable groups for building prefabs.</li>
+														<li>On-demand loading to reduce unnecessary residency.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>CPU/GPU deep profiling</summary>
+													<ul>
+														<li>Unity Profiler and targeted ProfileMarker instrumentation.</li>
+														<li>Frame Debugger and NVIDIA Nsight for draw calls and GPU costs.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Memory profiling and management</summary>
+													<ul>
+														<li>Tracked memory growth in Unity Memory Profiler.</li>
+														<li>Identified prefabs loaded before they were needed.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Rendering and shader bottlenecks</summary>
+													<ul>
+														<li>Excess terrain layers driving up splatmap sampling.</li>
+														<li>Material differences blocking grass instancing.</li>
+														<li>Lighting-aware LOD and culling.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Asset residency and import audits</summary>
+													<ul>
+														<li>Oversized or misconfigured textures.</li>
+														<li>Large audio files and incorrect import settings.</li>
+														<li>Assets that stayed loaded out of view.</li>
+													</ul>
+												</details>
+											</li>
 										</ul>
 									</div>
 									<div class="col-4 col-12-small">
 										<h4>Tools</h4>
 										<ul class="detail-list">
-											<details>
-												<summary>Designer-facing editor windows</summary>
-												<p>Focused tools that let designers inspect, prepare, and edit production data without digging through scenes manually.</p>
-											</details>
-											<details>
-												<summary>Custom inspectors</summary>
-												<p>Inspector UI that exposes useful controls, hides noise, and makes complex assets safer to edit.</p>
-											</details>
-											<details>
-												<summary>Validation and setup tools</summary>
-												<p>Checks for missing references, invalid scene setup, component requirements, and data that would break at runtime.</p>
-											</details>
-											<details>
-												<summary>Asset setup workflow tools</summary>
-												<p>Automation that speeds up repetitive asset preparation for designers and artists.</p>
-											</details>
+											<li>
+												<details>
+													<summary>Designer-facing editor windows</summary>
+													<ul>
+														<li>Component-based scene scans for designer-facing editor tools.</li>
+														<li>Polaroid clue capture and puzzle pose authoring.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Custom inspectors</summary>
+													<ul>
+														<li>Focused controls for editing complex assets.</li>
+														<li>Production data inspection in the Unity editor.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Validation and setup tools</summary>
+													<ul>
+														<li>Checks for missing references and required components.</li>
+														<li>Scene setup checks to catch runtime issues.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Asset setup workflow tools</summary>
+													<ul>
+														<li>Building import guidelines for tunnel alignment.</li>
+														<li>Unity setup tools for designers and artists.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Rapid prototyping</summary>
+													<ul>
+														<li>Playable feature prototypes for team evaluation.</li>
+														<li>Demos for existing and prospective projects.</li>
+													</ul>
+												</details>
+											</li>
+											<li>
+												<details>
+													<summary>Collaboration and review</summary>
+													<ul>
+														<li>Code review, mentoring and debugging feedback.</li>
+														<li>Documented technical decisions and profiling practices.</li>
+														<li>Reviewed and tested Codex-assisted changes.</li>
+													</ul>
+												</details>
+											</li>
 										</ul>
 									</div>
 								</div>
@@ -158,10 +290,6 @@
 				<!-- Footer -->
 					<footer id="footer">
 						<section class="split contact">
-							<section>
-								<h3>Email</h3>
-								<p><a href="mailto:caraherphilip@gmail.com">caraherphilip@gmail.com</a></p>
-							</section>
 							<section>
 								<h3>Social</h3>
 								<ul class="icons alt">

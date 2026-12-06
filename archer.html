@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- Massively by HTML5 UP | html5up.net | CCA 3.0 license -->
+<html lang="en">
+	<head>
+		<title>Archer Case Study | Philip Caraher</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="assets/css/main.css">
+		<link rel="stylesheet" href="assets/css/project-pages.css">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<header id="header">
+				<a href="index.html#header" class="logo">Philip Caraher</a>
+			</header>
+			<nav id="nav" aria-label="Main navigation">
+				<ul class="links">
+					<li><a href="index.html#header">Home</a></li>
+					<li class="active"><a href="unity.html">Unity</a></li>
+					<li><a href="generic.html">Other Work</a></li>
+					<li><a href="unreal.html">Unreal</a></li>
+					<li><a href="#footer">Contact</a></li>
+				</ul>
+				<ul class="icons">
+					<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+					<li><a href="https://github.com/PCaraher" class="icon fa-github"><span class="label">GitHub</span></a></li>
+				</ul>
+			</nav>
+			<main id="main">
+				<article>
+					<header>
+						<p><a href="unity.html#archer"><span class="icon fa-arrow-left" aria-hidden="true"></span> Back to Projects</a></p>
+						<h1>Archer</h1>
+						<p><strong>Solo Developer &middot; In Development</strong>
+						Archer is a mobile AR horror mystery about exploring a building, investigating rooms, and finding clues. I handle game design and programming and use art and audio assets made by other creators.</p>
+					</header>
+					<section>
+						<h2>AR Exploration and Interaction</h2>
+						<p>I use AR Foundation's six degrees of freedom (6DOF) tracking to map the device's position and orientation to the in-game camera. The player can move closer to examine a clue or change their angle to look into the next room. The game targets iOS and Android, and I have tested room exploration, interactions, and playable photo puzzles on Android.</p>
+						<div class="archer-media">
+							<div class="archer-screenshots">
+								<a href="images/Room1.png"><img src="images/Room1.png" width="2559" height="1135" loading="lazy" alt="An overhead view of a room with a photo clue on the table and a light above the door."></a>
+								<a href="images/Room2.png"><img src="images/Room2.png" width="2559" height="1140" loading="lazy" alt="A sitting room with a checkerboard floor, wooden tables, and a pool of light from a ceiling lamp."></a>
+								<a href="images/Room3.png"><img src="images/Room3.png" width="2559" height="1135" loading="lazy" alt="A dark sitting area with a small patch of light near the doorway."></a>
+								<a href="images/Room3_1.png"><img src="images/Room3_1.png" width="2559" height="1137" loading="lazy" alt="A blue-grey hallway with tall windows, boxes, and a checkerboard floor."></a>
+							</div>
+							<div class="archer-clips" data-clip-prefix="images/archer-">
+								<div class="clip-controls" role="group" aria-label="Archer gameplay clips" hidden>
+									<button type="button" class="small primary" aria-pressed="true" data-clip="room-exploration" data-alt="Archer's camera pans across the room from the window to the stairs.">Room</button>
+									<button type="button" class="small" aria-pressed="false" data-clip="photo-clue" data-alt="The player picks up and examines a photograph.">Photo Clue</button>
+									<button type="button" class="small" aria-pressed="false" data-clip="dark-doorway" data-alt="The camera turns from a window and peers through a dark doorway.">Doorway</button>
+									<button type="button" class="small clip-motion" aria-label="Pause" title="Pause animation"><span class="icon fa-pause" aria-hidden="true"></span></button>
+								</div>
+								<img src="images/archer-room-exploration.jpg" width="260" height="592" alt="Archer's camera pans across the room from the window to the stairs.">
+							</div>
+						</div>
+					</section>
+					<section>
+						<h2>Photo Puzzle and Level Authoring</h2>
+						<p>I built Unity tools for authoring rooms and reusable puzzle interactions. For photo puzzles, the tool captures the Scene view as a usable texture and records the camera position and rotation, plus a tolerance for matching the view in-game.</p>
+						<figure class="archer-video">
+							<video controls playsinline preload="metadata" width="1920" height="1080" aria-label="Archer photo authoring in Unity" aria-describedby="archer-video-description">
+								<source src="images/PhotoAuthoring.mp4" type="video/mp4">
+								<a href="images/PhotoAuthoring.mp4">Watch the photo authoring video</a>
+							</video>
+							<figcaption id="archer-video-description">Creating a photo clue in the Unity Editor and saving the camera pose used to solve the puzzle.</figcaption>
+						</figure>
+					</section>
+					<section>
+						<h2>Planned Work</h2>
+						<ul>
+							<li>Finish designing the levels and puzzles.</li>
+							<li>Develop sound design for tension and spatial immersion.</li>
+							<li>Add save/load support and customizable mobile settings.</li>
+							<li>Profile and optimize once representative content is in place.</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+			<footer id="footer">
+				<section class="split contact">
+					<section>
+						<h2>Social</h2>
+						<ul class="icons alt">
+							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</section>
+			</footer>
+			<div id="copyright">
+				<ul><li>Philip Caraher</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+			</div>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/clip-carousel.js" defer></script>
+	</body>
+</html>

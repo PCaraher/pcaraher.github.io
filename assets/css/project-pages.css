@@ -1,0 +1,80 @@
+#wrapper {
+	min-height: 100vh;
+}
+
+#wrapper > .bg {
+	background-size: auto, auto, cover;
+}
+
+#header {
+	height: 8rem;
+	padding-bottom: 2rem;
+}
+
+#nav {
+	margin-top: 0;
+}
+
+#main :not(.major) > p {
+	font-style: normal;
+	text-align: left;
+}
+
+#main header strong,
+.project-compact p strong {
+	display: block;
+}
+
+#main .image img {
+	height: auto;
+}
+
+.project-gallery {
+	margin-bottom: 1.5rem;
+}
+
+#main .compact-portrait {
+	aspect-ratio: 16 / 9;
+	background-color: #f4f4f4;
+	display: grid;
+	place-items: center;
+}
+
+#main .compact-portrait img {
+	width: 100%;
+	height: 100%;
+	min-height: 0;
+	object-fit: contain;
+}
+
+.project-compact {
+	padding-block: 1.5rem;
+}
+
+.project-compact + .project-compact {
+	border-top: 2px solid #eeeeee;
+}
+
+.project-compact h2 {
+	margin-bottom: 0.5rem;
+}
+
+.project-role em {
+	color: #595f66;
+}
+
+.fpc-video {
+	display: block;
+	width: 100%;
+	max-width: 40rem;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border: 0;
+	margin: 0 auto 1.5rem;
+}
+
+@media (max-width: 736px) {
+	#main h1 {
+		font-size: 2.4rem;
+	}
+}

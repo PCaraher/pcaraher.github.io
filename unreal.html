@@ -1,105 +1,71 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+<!DOCTYPE html>
+<!-- Massively by HTML5 UP | html5up.net | CCA 3.0 license -->
+<html lang="en">
 	<head>
-		<title>Philip Caraher - Unreal Work</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<title>Unreal | Philip Caraher</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="assets/css/main.css">
+		<link rel="stylesheet" href="assets/css/project-pages.css">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
 	</head>
 	<body class="is-preload">
-
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Header -->
-					<header id="header">
-						<a href="unreal.html" class="logo">Unreal</a>
-					</header>
-
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li><a href="index.html#header">Home</a></li>
-							<li><a href="unity.html">Unity</a></li>
-							<li><a href="generic.html">Other Work</a></li>
-							<li class="active"><a href="unreal.html">Unreal</a></li>
-							<li><a href="#footer">Contact</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="https://github.com/PCaraher" class="icon fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-						<section class="post">
-							<header class="major">
-								<h1>Unreal</h1>
-								<p>Small UE5 learning projects alongside my primary Unity production work.</p>
-							</header>
-
-							<div class="box case-study">
-								<h2>RTS Camera</h2>
-								<div class="row gtr-50 gtr-uniform">
-									<div class="col-6"><span class="image fit"><img src="images/rtsBP.png" alt="Unreal Engine blueprint graph for RTS camera movement"></span></div>
-									<div class="col-6"><span class="image fit"><img src="images/rtsIMC.png" alt="Unreal Engine enhanced input mapping context for RTS camera controls"></span></div>
-								</div>
-								<dl class="project-summary">
-									<dt>Role</dt>
-									<dd>Personal UE5 learning project</dd>
-									<dt>Focus</dt>
-									<dd>Enhanced Input, controller and keyboard support, spring-arm camera movement, zoom timelines, Blueprints, and C++.</dd>
-								</dl>
-								<p>
-									I started this project to recreate the camera feel from the first Halo Wars while learning Unreal Engine 5. The camera uses Enhanced Input mapping contexts for controller and keyboard/mouse input, with movement driven by an actor and zoom handled through timeline output for camera rotation and position.
-								</p>
-								<ul class="actions special">
-									<li><a href="https://github.com/PCaraher/RTSCamera" class="button large" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-								</ul>
+		<div id="wrapper">
+			<header id="header">
+				<a href="index.html#header" class="logo">Philip Caraher</a>
+			</header>
+			<nav id="nav" aria-label="Main navigation">
+				<ul class="links">
+					<li><a href="index.html#header">Home</a></li>
+					<li><a href="unity.html">Unity</a></li>
+					<li><a href="generic.html">Other Work</a></li>
+					<li class="active"><a href="unreal.html" aria-current="page">Unreal</a></li>
+					<li><a href="#footer">Contact</a></li>
+				</ul>
+				<ul class="icons">
+					<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+					<li><a href="https://github.com/PCaraher" class="icon fa-github"><span class="label">GitHub</span></a></li>
+				</ul>
+			</nav>
+			<main id="main">
+				<section>
+					<h1>Unreal</h1>
+					<p>Personal Unreal Engine 5 learning projects alongside my Unity production work.</p>
+					<article class="project-compact" id="rts-camera" aria-labelledby="rts-camera-title">
+						<div class="row gtr-uniform">
+							<div class="col-5 col-12-small">
+								<a class="image fit" href="images/rtsBP.png"><img src="images/rtsBP.png" width="1359" height="870" alt="Unreal Engine Blueprint graph for RTS camera movement"></a>
 							</div>
-						</section>
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<section class="split contact">
-							<section>
-								<h3>Email</h3>
-								<p><a href="mailto:caraherphilip@gmail.com">caraherphilip@gmail.com</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
-
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>Philip Caraher</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
-					<div class="bg fixed" style="transform: none;"></div>
-
+							<div class="col-7 col-12-small">
+								<h2 id="rts-camera-title">RTS Camera</h2>
+								<p><strong>Personal UE5 Learning Project</strong>I built a spring-arm strategy camera with controller and keyboard/mouse input, plus timeline-driven zoom.</p>
+								<a href="rts-camera.html" class="button primary" aria-label="Read case study: RTS Camera">Read <span class="icon fa-arrow-right" aria-hidden="true"></span></a>
+							</div>
+						</div>
+					</article>
+				</section>
+			</main>
+			<footer id="footer">
+				<section class="split contact">
+					<section>
+						<h2>Social</h2>
+						<ul class="icons alt">
+							<li><a href="https://linkedin.com/in/philipcaraher" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
+							<li><a href="https://github.com/PCaraher" class="icon alt fa-github"><span class="label">GitHub</span></a></li>
+						</ul>
+					</section>
+				</section>
+			</footer>
+			<div id="copyright">
+				<ul><li>Philip Caraher</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
 			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
 	</body>
 </html>
